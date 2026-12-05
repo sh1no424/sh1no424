@@ -11,12 +11,12 @@ I build AI agents, design software systems and automate real-world business proc
 
 ```diff
 + currently exploring
-+├── Agent Harness Engineering
-+├── Autonomous Software Development
-+├── Multi-Agent Architecture
-+├── AI-powered developer tools
-+├── AI System Reliability
-+└── System architecture & design
+├── Agent Harness Engineering
+├── Autonomous Software Development
+├── Multi-Agent Architecture
+├── AI-powered developer tools
+├── AI System Reliability
+└── System architecture & design
 ```
 
 ## 02 / languages
