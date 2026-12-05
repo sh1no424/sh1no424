@@ -81,4 +81,4 @@ I build AI agents, design software systems and automate real-world business proc
 
 ---
 
-<p align="center"><sub>always building. always learning.</sub></p>
+<p align="center"><sub>I am a life-form that was born in the sea of information.</sub></p>
